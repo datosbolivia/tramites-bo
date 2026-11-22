@@ -7758,3 +7758,69 @@ DS N°5643 del 29 de junio de 2026.
 2026-11-15T11:39+00:00,2981,Corporación del Seguro Social Militar,Requisitos Para Préstamo Regular Sin Garantes (Préstamo Nuevo) Servicio Activo,fechaActualización,13/11/2025,13/11/2026
 2026-11-15T11:39+00:00,2984,Corporación del Seguro Social Militar,Póliza Para Préstamo Regular Sin Garantes (Préstamo Nuevo) -  Servicio Activo,fechaActualización,13/11/2025,13/11/2026
 2026-11-15T11:39+00:00,2985,Corporación del Seguro Social Militar,Guía Para Préstamo Nuevo Sin Garantes - Servicio Activo,fechaActualización,13/11/2025,13/11/2026
+2026-11-22T12:08+00:00,1006,Agencia de Gobierno Electrónico y Tecnologías de Información y Comunicación,Registro en Ciudadanía Digital,fechaActualización,09/09/2026,18/11/2026
+2026-11-22T12:08+00:00,1448,Autoridad de Fiscalización y Control de Cooperativas,INSCRIPCIÓN DE LOS TRIBUNALES DE HONOR DE LAS COOPERATIVAS,fechaActualización,18/11/2025,18/11/2026
+2026-11-22T12:08+00:00,1670,Depósitos Aduaneros Bolivianos,CONTROL DE TRÁNSITOS DE EXPORTACIÓN,ubicaciones[5]['ubicacion']['latitud'],-16.57092623508136,-16.569164
+2026-11-22T12:08+00:00,1670,Depósitos Aduaneros Bolivianos,CONTROL DE TRÁNSITOS DE EXPORTACIÓN,ubicaciones[5]['ubicacion']['longitud'],-69.03152303817785,-69.031959
+2026-11-22T12:08+00:00,2137,Agencia de Gobierno Electrónico y Tecnologías de Información y Comunicación,Integración de Mecanismos de Ciudadanía Digital,fechaActualización,11/07/2026,18/11/2026
+2026-11-22T12:08+00:00,2140,Agencia de Gobierno Electrónico y Tecnologías de Información y Comunicación,Integración de Servicio de Emisión de Facturas Electrónicas,fechaActualización,11/07/2026,18/11/2026
+2026-11-22T12:08+00:00,2141,Agencia de Gobierno Electrónico y Tecnologías de Información y Comunicación,Integración de Pasarela de Pagos del Estado,fechaActualización,11/07/2026,18/11/2026
+2026-11-22T12:08+00:00,2142,Agencia de Gobierno Electrónico y Tecnologías de Información y Comunicación,Integración en Plataforma de Interoperabilidad del Estado,fechaActualización,08/08/2026,18/11/2026
+2026-11-22T12:08+00:00,2143,Agencia de Gobierno Electrónico y Tecnologías de Información y Comunicación,Alertas y avisos de seguridad informática,fechaActualización,11/07/2026,18/11/2026
+2026-11-22T12:08+00:00,2144,Agencia de Gobierno Electrónico y Tecnologías de Información y Comunicación,Concientización en Ciberseguridad,fechaActualización,11/07/2026,18/11/2026
+2026-11-22T12:08+00:00,2145,Agencia de Gobierno Electrónico y Tecnologías de Información y Comunicación,Notificación de Incidentes de Seguridad Informática,fechaActualización,11/07/2026,18/11/2026
+2026-11-22T12:08+00:00,2146,Agencia de Gobierno Electrónico y Tecnologías de Información y Comunicación,Evaluación de Seguridad Informática,fechaActualización,09/09/2026,18/11/2026
+2026-11-22T12:08+00:00,2515,Instituto Nacional de Salud Ocupacional,EXAMEN PREOCUPACIONAL,fechaActualización,04/09/2026,18/11/2026
+2026-11-22T12:08+00:00,2515,Instituto Nacional de Salud Ocupacional,EXAMEN PREOCUPACIONAL,modalidades[0]['publico'][0]['costos'][0]['conceptoPago'],EXAMEN PREOCUPACIONAL BASICO,EXAMEN PREOCUPACIONAL BÁSICO CIUDAD DE COCHABAMBA
+2026-11-22T12:08+00:00,2515,Instituto Nacional de Salud Ocupacional,EXAMEN PREOCUPACIONAL,modalidades[0]['publico'][0]['costos'][0]['costo'],236.50,500.00
+2026-11-22T12:08+00:00,2515,Instituto Nacional de Salud Ocupacional,EXAMEN PREOCUPACIONAL,modalidades[0]['publico'][0]['requisitos'][1]['comentario'],"En caso de empresas que requieren el servicio, deben realizar una Solicitud de Cotización dirigida al Director General Ejecutivo del INSO, señalando el número telefonico/celular de referencia y/o correo electrónico para remitir la respuesta. ","(opcional) En caso de empresas que requieren el servicio, deben realizar una Solicitud de Cotización dirigida al Director General Ejecutivo del INSO, señalando el número telefonico/celular de referencia y/o correo electrónico para remitir la respuesta. "
+2026-11-22T12:08+00:00,2518,Instituto Nacional de Salud Ocupacional,CONTROL PERIODICO DE SALUD,fechaActualización,04/12/2025,18/11/2026
+2026-11-22T12:08+00:00,2518,Instituto Nacional de Salud Ocupacional,CONTROL PERIODICO DE SALUD,marcoLegal,"Constitución Política del Estado Plurinacional de Bolivia, de 7 de febrero de 2009.
+Ley N° 3131, de 8 de agosto de 2005, del Ejercicio Profesional Médico.
+Reglamento a la Ley N° 3131 del Ejercicio Profesional Médico.
+Decreto Ley Nº 15629, de 18 de julio de 1978, Código de Salud.
+Decreto Supremo Nº 26119, 22 de marzo de 2001, que agrupa en una sola norma jurídica, todas las disposiciones relativas a la creación y funcionamiento del Instituto Nacional de Salud Ocupacional – INSO
+Decreto Supremo N° 28562, de 22 de diciembre de 2005. 
+Código de Seguridad Social de 14 de diciembre de 1956.
+","Constitución Política del Estado Plurinacional de Bolivia, de 7 de febrero de 2009. Ley N° 3131, de 8 de agosto de 2005, del Ejercicio Profesional Médico. Reglamento a la Ley N° 3131 del Ejercicio Profesional Médico. Decreto Ley Nº 15629, de 18 de julio de 1978, Código de Salud. Decreto Supremo Nº 26119, 22 de marzo de 2001, que agrupa en una sola norma jurídica, todas las disposiciones relativas a la creación y funcionamiento del Instituto Nacional de Salud Ocupacional – INSO. Decreto Supremo N° 28562, de 22 de diciembre de 2005. Código de Seguridad Social de 14 de diciembre de 1956."
+2026-11-22T12:08+00:00,2518,Instituto Nacional de Salud Ocupacional,CONTROL PERIODICO DE SALUD,modalidades[0]['publico'][0]['requisitos'][0]['comentario'],(Origina y fotocopia),(Original)
+2026-11-22T12:08+00:00,2518,Instituto Nacional de Salud Ocupacional,CONTROL PERIODICO DE SALUD,modalidades[0]['publico'][0]['requisitos'][1]['comentario'],"En caso de empresas que requieren el servicio, deben realizar una Solicitud de Cotización dirigida al Director General Ejecutivo del INSO, señalando el número de telefono/celular de referencia y/o correo electrónico para remitir la respuesta. ","(Opcional) En caso de empresas que requieren el servicio, deben realizar una Solicitud de Cotización dirigida al Director General Ejecutivo del INSO, señalando el número de telefono/celular de referencia y/o correo electrónico para remitir la respuesta. "
+2026-11-22T12:08+00:00,2856,Instituto Nacional de Salud Ocupacional,EXAMEN POST OCUPACIONAL,descripcion,. Es la evaluación médica que se realiza al trabajador cuando concluye su relación laboral para cumplir las tareas o funciones para las que fue asignado bajo determinado cargo con la finalidad de determinar el estado y condiciones de su salud hasta ese momento.,Es la evaluación médica que se realiza al trabajador cuando concluye su relación laboral para cumplir las tareas o funciones para las que fue asignado bajo determinado cargo con la finalidad de determinar el estado y condiciones de su salud hasta ese momento.
+2026-11-22T12:08+00:00,2856,Instituto Nacional de Salud Ocupacional,EXAMEN POST OCUPACIONAL,fechaActualización,04/12/2025,18/11/2026
+2026-11-22T12:08+00:00,2856,Instituto Nacional de Salud Ocupacional,EXAMEN POST OCUPACIONAL,modalidades[0]['publico'][0]['requisitos'][0]['comentario'],(Origina y fotocopia),(Original)
+2026-11-22T12:08+00:00,2856,Instituto Nacional de Salud Ocupacional,EXAMEN POST OCUPACIONAL,modalidades[0]['publico'][0]['requisitos'][1]['comentario'],"En caso de empresas que requieren el servicio, deben realizar una Solicitud de Cotización dirigida al Director General Ejecutivo del INSO, señalando el número telefonico/celular de referencia y/o correo electrónico para remitir la respuesta","(Opcional) En caso de empresas que requieren el servicio, deben realizar una Solicitud de Cotización dirigida al Director General Ejecutivo del INSO, señalando el número telefonico/celular de referencia y/o correo electrónico para remitir la respuesta"
+2026-11-22T12:08+00:00,2857,Instituto Nacional de Salud Ocupacional,EVALUACIÓN DE PUESTO DE TRABAJO,descripcion,". La evaluación médica por cambio de puesto de trabajo o reincorporación laboral, se realiza al trabajador para contrastar las condiciones de salud del trabajador y los cambios o modificaciones del puesto de trabajo, con la finalidad de emitir un juicio médico, a través de recomendaciones al empleador, para ello se deben considerar el estado de salud actual del trabajador, las exigencias del puesto de trabajo, considerando magnitud, intensidad y/o frecuencia de las actividades que desarrolla.","La evaluación médica por cambio de puesto de trabajo o reincorporación laboral, se realiza al trabajador para contrastar las condiciones de salud del trabajador y los cambios o modificaciones del puesto de trabajo, con la finalidad de emitir un juicio médico, a través de recomendaciones al empleador, para ello se deben considerar el estado de salud actual del trabajador, las exigencias del puesto de trabajo, considerando magnitud, intensidad y/o frecuencia de las actividades que desarrolla."
+2026-11-22T12:08+00:00,2857,Instituto Nacional de Salud Ocupacional,EVALUACIÓN DE PUESTO DE TRABAJO,fechaActualización,04/12/2025,18/11/2026
+2026-11-22T12:08+00:00,2857,Instituto Nacional de Salud Ocupacional,EVALUACIÓN DE PUESTO DE TRABAJO,modalidades[0]['publico'][0]['requisitos'][0]['comentario'],(Origina y fotocopia),(Original)
+2026-11-22T12:08+00:00,2857,Instituto Nacional de Salud Ocupacional,EVALUACIÓN DE PUESTO DE TRABAJO,modalidades[0]['publico'][0]['requisitos'][1]['comentario'],"En caso de empresas que requieren el servicio, deben realizar una Solicitud de Evaluacion de Puesto de Trabajo dirigida al Director General Ejecutivo del INSO, señalando el número telefonico/celular de referencia y/o correo electrónico para remitir la respuesta, adjuntando la siguiente documentacion:
+1. Fotocopia de Certificados médicos actualizados de las especialidades que realiza 
+tratamiento, CON LAS RECOMENDACIONES PERTINENTES, que tengan sello 
+institucional  
+2.  Informe del Empleador o manual de funciones que describa las funciones que realiza el 
+trabajador 
+3. Adjuntar el dictamen de invalidez del Tribunal Médico Calificador de la Seguridad Social 
+de Largo Plazo, cuando corresponda.  ","(Opcional) En caso de empresas que requieren el servicio, deben realizar una Solicitud de Evaluación de Puesto de Trabajo dirigida al Director General Ejecutivo del INSO, señalando el número telefónico/celular de referencia y/o correo electrónico para remitir la respuesta, adjuntando la siguiente documentacion:
+1. Fotocopia de Certificados médicos actualizados de las especialidades que realiza 
+tratamiento, CON LAS RECOMENDACIONES PERTINENTES, que tengan sello 
+institucional  
+2.  Informe del Empleador o manual de funciones que describa las funciones que realiza el 
+trabajador 
+3. Adjuntar el dictamen de invalidez del Tribunal Médico Calificador de la Seguridad Social 
+de Largo Plazo, cuando corresponda.  "
+2026-11-22T12:08+00:00,2986,Empresa Pública YACANA,SERVICIO DE SELECCIÓN DE FIBRA  - BLANCO,fechaActualización,17/11/2025,17/11/2026
+2026-11-22T12:08+00:00,2987,Empresa Pública YACANA,SERVICIO DE SELECCIÓN DE FIBRA  - COLOR,fechaActualización,17/11/2025,17/11/2026
+2026-11-22T12:08+00:00,2988,Empresa Pública YACANA,SERVICIO DE LAVADO - LLAMA,fechaActualización,17/11/2025,17/11/2026
+2026-11-22T12:08+00:00,2989,Empresa Pública YACANA,SERVICIO DE LAVADO - OVEJA,fechaActualización,17/11/2025,17/11/2026
+2026-11-22T12:08+00:00,2990,Empresa Pública YACANA,SERVICIO DE LAVADO - ALPACA,fechaActualización,17/11/2025,17/11/2026
+2026-11-22T12:08+00:00,2991,Empresa Pública YACANA,SERVICO DE CARDADO,fechaActualización,17/11/2025,17/11/2026
+2026-11-22T12:08+00:00,2992,Empresa Pública YACANA,SERVICO DE PEINADO (TOP),fechaActualización,17/11/2025,17/11/2026
+2026-11-22T12:08+00:00,2993,Empresa Pública YACANA,SERVICIO DE HILADO,fechaActualización,17/11/2025,17/11/2026
+2026-11-22T12:08+00:00,2994,Empresa Pública YACANA,SERVICIO DE ACABADO (Lavado y Suavizado),fechaActualización,17/11/2025,17/11/2026
+2026-11-22T12:08+00:00,2995,Empresa Pública YACANA,SERVICIO DE ENCONADO,fechaActualización,17/11/2025,17/11/2026
+2026-11-22T12:08+00:00,2996,Empresa Pública YACANA,SERVICIO DE TEÑIDO,fechaActualización,17/11/2025,17/11/2026
+2026-11-22T12:08+00:00,2997,Corporación del Seguro Social Militar,Póliza Para Préstamo Regular Con Garantes (Préstamo Nuevo) - Servicio Activo,fechaActualización,17/11/2025,17/11/2026
+2026-11-22T12:08+00:00,2998,Corporación del Seguro Social Militar,Guía Para Préstamo Nuevo Con Garantes - Servicio Activo,fechaActualización,17/11/2025,17/11/2026
+2026-11-22T12:08+00:00,2999,Corporación del Seguro Social Militar,Solicitud Para Préstamo Regular Sin Garantes (Préstamo Nuevo) Servicio Activo,fechaActualización,17/11/2025,17/11/2026
+2026-11-22T12:08+00:00,3000,Corporación del Seguro Social Militar,Contrato Para Préstamo Regular Sin Garantes (Refinanciamiento) - Servicio Activo,fechaActualización,17/11/2025,17/11/2026
+2026-11-22T12:08+00:00,3001,Corporación del Seguro Social Militar,Requisitos Para Préstamo Regular Sin Garantes (Refinanciamiento) - Servicio Activo,fechaActualización,17/11/2025,17/11/2026
+2026-11-22T12:08+00:00,3002,Corporación del Seguro Social Militar,Solicitud Para Préstamo Regular Sin Garantes (Refinanciamiento) Servicio Activo,fechaActualización,17/11/2025,17/11/2026
